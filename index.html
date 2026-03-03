@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>正在轉跳至 雲端學園...</title>
+    <!-- 第一道防線：Meta 標籤瞬間自動跳轉 -->
+    <meta http-equiv="refresh" content="0;url=https://script.google.com/macros/s/AKfycbx4bcptfRwuC3q9gBnAIlGkiAnLPV_x6UBObfn-wOQJjPNVRLVxpmKlXIdgu8ROVdzJ4g/exec">
+    <style>
+        body {
+            font-family: sans-serif;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f8fafc;
+            color: #334155;
+        }
+        .loader {
+            border: 4px solid #e2e8f0;
+            border-top: 4px solid #3b82f6;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin-bottom: 20px;
+        }
+        @keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+    </style>
+</head>
+<body>
+    <div class="loader"></div>
+    <h3>正在載入雲端學園，請稍候...</h3>
+    <p style="font-size: 14px; color: #64748b;">若畫面沒有自動跳轉，請點擊 <a href="https://script.google.com/macros/s/AKfycbx4bcptfRwuC3q9gBnAIlGkiAnLPV_x6UBObfn-wOQJjPNVRLVxpmKlXIdgu8ROVdzJ4g/exec" style="color: #2563eb;">這裡</a>。</p>
+
+    <!-- 第二道防線：JavaScript 強制跳轉，避免瀏覽器快取問題 -->
+    <script>
+        window.location.replace("https://script.google.com/macros/s/AKfycbx4bcptfRwuC3q9gBnAIlGkiAnLPV_x6UBObfn-wOQJjPNVRLVxpmKlXIdgu8ROVdzJ4g/exec");
+    </script>
+</body>
+</html>
